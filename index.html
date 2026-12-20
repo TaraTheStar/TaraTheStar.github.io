@@ -58,9 +58,11 @@ h2{
   margin:0 0 1.1rem; padding-bottom:.5rem; border-bottom:1px solid var(--line);
 }
 
-.projects{list-style:none; margin:0; padding:0; display:grid; gap:1rem;
-  grid-template-columns:repeat(auto-fill, minmax(19rem, 1fr))}
+/* flex, not a grid: the cards of a short last row widen to fill it rather than
+   leaving an empty column beside them */
+.projects{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:1rem}
 .card{
+  flex:1 1 19rem;
   background:var(--bg-side); border:1px solid var(--line);
   border-left:3px solid var(--proj); border-radius:8px; padding:1.1rem 1.3rem;
   display:flex; flex-direction:column;
