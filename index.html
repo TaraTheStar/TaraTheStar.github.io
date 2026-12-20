@@ -11,18 +11,18 @@
 
 /* Suite palette: paper and gold are constants across every project; the ink
    is the project's own hue at L~9%, the accent that hue at L~75%/29%.
-   Tara sits at 245 (indigo); ensō is 306, familiar 269, microfreak-dfu 190, fp6-mobian 165. */
+   Tara sits at 245 (indigo); ensō is 306, familiar 269, fintan 288, gabija 233, microfreak-dfu 190, fp6-mobian 165. */
 :root{
   --bg:#0f0e1e; --bg-side:#151328; --code-bg:#1a1830; --line:#272541;
   --fg:#e2e1ef; --fg-dim:#9492aa; --accent:#a29ce2; --gold:#c9a55c;
-  --enso:#b889a8; --familiar:#c3a3e6; --azoth:#c9a55c; --microfreak:#9fd0d8; --fp6:#a4dacd;
+  --enso:#b889a8; --familiar:#c3a3e6; --fintan:#d6a7e2; --gabija:#a7aee2; --azoth:#c9a55c; --microfreak:#9fd0d8; --fp6:#a4dacd;
   --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='280' height='280'><g fill='%23b0abe0'><circle cx='24' cy='41' r='1' opacity='.24'/><circle cx='131' cy='19' r='.8' opacity='.18'/><circle cx='217' cy='70' r='1.1' opacity='.22'/><circle cx='75' cy='112' r='.7' opacity='.16'/><circle cx='183' cy='151' r='1' opacity='.2'/><circle cx='39' cy='203' r='.9' opacity='.18'/><circle cx='249' cy='222' r='.8' opacity='.22'/><circle cx='121' cy='258' r='1' opacity='.16'/></g></svg>");
 }
 @media (prefers-color-scheme:light){
   :root{
     --bg:#f9f5ec; --bg-side:#efeadf; --code-bg:#f2ede4; --line:#ddd6ca;
     --fg:#1b1a28; --fg-dim:#69677e; --accent:#332e66; --gold:#6f5520;
-    --enso:#4f284b; --familiar:#4b2e66; --azoth:#6f5520; --microfreak:#29595f; --fp6:#296b5b;
+    --enso:#4f284b; --familiar:#4b2e66; --fintan:#5d2b69; --gabija:#2b3269; --azoth:#6f5520; --microfreak:#29595f; --fp6:#296b5b;
     --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='g'><feTurbulence baseFrequency='0.85' numOctaves='1' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.10 0 0 0 0 0.10 0 0 0 0 0.14 0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>");
   }
 }
@@ -67,6 +67,8 @@ h2{
 }
 .card.enso{--proj:var(--enso)}
 .card.familiar{--proj:var(--familiar)}
+.card.fintan{--proj:var(--fintan)}
+.card.gabija{--proj:var(--gabija)}
 .card.azoth{--proj:var(--azoth)}
 .card.microfreak{--proj:var(--microfreak)}
 .card.fp6{--proj:var(--fp6)}
@@ -123,8 +125,8 @@ footer a:hover{color:var(--accent)}
 
   <section>
   <h2>Local AI</h2>
-  <p class="cat">Local-first AI tools in Go. They run against whatever model you
-  already serve, on a network you control. No cloud dependency, no accounts, no telemetry.</p>
+  <p class="cat">Local-first AI tools in Go: the box that serves the model, and what runs
+  against it, on a network you control. No cloud dependency, no vendor accounts, no telemetry.</p>
   <ul class="projects">
 
     <li class="card enso">
@@ -148,6 +150,30 @@ footer a:hover{color:var(--accent)}
         <a href="https://tarathestar.github.io/familiar/">documentation</a>
         <span class="sep">·</span>
         <a href="https://github.com/TaraTheStar/familiar">source</a>
+      </p>
+    </li>
+
+    <li class="card fintan">
+      <h3><a href="https://tarathestar.github.io/fintan/">fintan</a></h3>
+      <p>A private assistant for the people of one household, on a box they own. Each person
+      has their own personas, conversations, and memory, which nobody else on the box can
+      read. People join with a passkey, and code runs only in containers.</p>
+      <p class="links">
+        <a href="https://tarathestar.github.io/fintan/">documentation</a>
+        <span class="sep">·</span>
+        <a href="https://github.com/TaraTheStar/fintan">source</a>
+      </p>
+    </li>
+
+    <li class="card gabija">
+      <h3><a href="https://tarathestar.github.io/gabija/">gabija</a></h3>
+      <p>Tends a local-LLM server on an AMD Strix Halo box: the engines that run models on
+      the GPU, and the models they serve, kept in step with a shared list of
+      recommendations. It can install fintan beside them.</p>
+      <p class="links">
+        <a href="https://tarathestar.github.io/gabija/">documentation</a>
+        <span class="sep">·</span>
+        <a href="https://github.com/TaraTheStar/gabija">source</a>
       </p>
     </li>
 
