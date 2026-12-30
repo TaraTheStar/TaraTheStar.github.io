@@ -5,24 +5,25 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tara</title>
 <meta name="description" content="Software for hardware you own: local AI tools in Go, music tools, and mobile Linux.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f0e1e'/><path d='M16 4 L18.4 13.6 L28 16 L18.4 18.4 L16 28 L13.6 18.4 L4 16 L13.6 13.6 Z' fill='%23c9a55c'/></svg>">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2317101e'/><path d='M16 4 L18.4 13.6 L28 16 L18.4 18.4 L16 28 L13.6 18.4 L4 16 L13.6 13.6 Z' fill='%23c9a55c'/></svg>">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@400;500&display=swap');
 
-/* Suite palette: paper and gold are constants across every project; the ink
-   is the project's own hue at L~9%, the accent that hue at L~75%/29%.
-   Tara sits at 245 (indigo); ensō is 306, familiar 269, fintan 288, gabija 233, microfreak-dfu 190, fp6-mobian 165. */
+/* Suite palette: paper, gold and the lavender ground (270) are constants across every project.
+   A family of projects shares one faded accent, and its projects differ by depth:
+   the AI tools the violet's relatives (ensō's Kaimurasaki 306, lavender 270, periwinkle 235),
+   music teal (192), Mobian sage (125). ensō alone keeps a ground of its own. */
 :root{
-  --bg:#0f0e1e; --bg-side:#151328; --code-bg:#1a1830; --line:#272541;
-  --fg:#e2e1ef; --fg-dim:#9492aa; --accent:#a29ce2; --gold:#c9a55c;
-  --enso:#b889a8; --familiar:#c3a3e6; --fintan:#d6a7e2; --gabija:#a7aee2; --azoth:#c9a55c; --microfreak:#9fd0d8; --fp6:#a4dacd;
-  --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='280' height='280'><g fill='%23b0abe0'><circle cx='24' cy='41' r='1' opacity='.24'/><circle cx='131' cy='19' r='.8' opacity='.18'/><circle cx='217' cy='70' r='1.1' opacity='.22'/><circle cx='75' cy='112' r='.7' opacity='.16'/><circle cx='183' cy='151' r='1' opacity='.2'/><circle cx='39' cy='203' r='.9' opacity='.18'/><circle cx='249' cy='222' r='.8' opacity='.22'/><circle cx='121' cy='258' r='1' opacity='.16'/></g></svg>");
+  --bg: hsl(270 30% 9%); --bg-side: hsl(270 26% 11.5%); --code-bg: hsl(270 24% 14%); --line: hsl(270 20% 22%);
+  --fg: hsl(270 18% 90%); --fg-dim: hsl(270 12% 66%); --accent: hsl(270 42% 77%); --gold:#c9a55c;
+  --enso:#b889a8; --familiar:hsl(270 42% 77%); --fintan:hsl(270 52% 70%); --gabija:hsl(235 42% 77%); --azoth:#c9a55c; --microfreak:hsl(192 42% 77%); --fp6:hsl(125 42% 77%);
+  --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='280' height='280'><g fill='%23c4a7e2'><circle cx='24' cy='41' r='1' opacity='.24'/><circle cx='131' cy='19' r='.8' opacity='.18'/><circle cx='217' cy='70' r='1.1' opacity='.22'/><circle cx='75' cy='112' r='.7' opacity='.16'/><circle cx='183' cy='151' r='1' opacity='.2'/><circle cx='39' cy='203' r='.9' opacity='.18'/><circle cx='249' cy='222' r='.8' opacity='.22'/><circle cx='121' cy='258' r='1' opacity='.16'/></g></svg>");
 }
 @media (prefers-color-scheme:light){
   :root{
     --bg:#f9f5ec; --bg-side:#efeadf; --code-bg:#f2ede4; --line:#ddd6ca;
-    --fg:#1b1a28; --fg-dim:#69677e; --accent:#332e66; --gold:#6f5520;
-    --enso:#4f284b; --familiar:#4b2e66; --fintan:#5d2b69; --gabija:#2b3269; --azoth:#6f5520; --microfreak:#29595f; --fp6:#296b5b;
+    --fg: hsl(270 18% 13%); --fg-dim: hsl(270 8% 38%); --accent: hsl(270 38% 31%); --gold:#6f5520;
+    --enso:#4f284b; --familiar:hsl(270 38% 31%); --fintan:hsl(270 44% 24%); --gabija:hsl(235 38% 31%); --azoth:#6f5520; --microfreak:hsl(192 38% 31%); --fp6:hsl(125 38% 31%);
     --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='g'><feTurbulence baseFrequency='0.85' numOctaves='1' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.10 0 0 0 0 0.10 0 0 0 0 0.14 0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>");
   }
 }
