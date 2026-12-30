@@ -16,14 +16,14 @@
 :root{
   --bg: hsl(270 30% 9%); --bg-side: hsl(270 26% 11.5%); --code-bg: hsl(270 24% 14%); --line: hsl(270 20% 22%);
   --fg: hsl(270 18% 90%); --fg-dim: hsl(270 12% 66%); --accent: hsl(270 42% 77%); --gold:#c9a55c;
-  --enso:#b889a8; --familiar:hsl(270 42% 77%); --fintan:hsl(270 52% 70%); --gabija:hsl(235 42% 77%); --azoth:#c9a55c; --microfreak:hsl(192 42% 77%); --fp6:hsl(125 42% 77%);
+  --enso:#b889a8; --familiar:hsl(270 42% 77%); --fintan:hsl(270 52% 70%); --gabija:hsl(235 42% 77%); --azoth:#c9a55c; --microfreak:hsl(192 42% 77%); --kinnara:hsl(192 52% 70%); --fp6:hsl(125 42% 77%);
   --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='280' height='280'><g fill='%23c4a7e2'><circle cx='24' cy='41' r='1' opacity='.24'/><circle cx='131' cy='19' r='.8' opacity='.18'/><circle cx='217' cy='70' r='1.1' opacity='.22'/><circle cx='75' cy='112' r='.7' opacity='.16'/><circle cx='183' cy='151' r='1' opacity='.2'/><circle cx='39' cy='203' r='.9' opacity='.18'/><circle cx='249' cy='222' r='.8' opacity='.22'/><circle cx='121' cy='258' r='1' opacity='.16'/></g></svg>");
 }
 @media (prefers-color-scheme:light){
   :root{
     --bg:#f9f5ec; --bg-side:#efeadf; --code-bg:#f2ede4; --line:#ddd6ca;
     --fg: hsl(270 18% 13%); --fg-dim: hsl(270 8% 38%); --accent: hsl(270 38% 31%); --gold:#6f5520;
-    --enso:#4f284b; --familiar:hsl(270 38% 31%); --fintan:hsl(270 44% 24%); --gabija:hsl(235 38% 31%); --azoth:#6f5520; --microfreak:hsl(192 38% 31%); --fp6:hsl(125 38% 31%);
+    --enso:#4f284b; --familiar:hsl(270 38% 31%); --fintan:hsl(270 44% 24%); --gabija:hsl(235 38% 31%); --azoth:#6f5520; --microfreak:hsl(192 38% 31%); --kinnara:hsl(192 44% 24%); --fp6:hsl(125 38% 31%);
     --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='g'><feTurbulence baseFrequency='0.85' numOctaves='1' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.10 0 0 0 0 0.10 0 0 0 0 0.14 0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>");
   }
 }
@@ -74,6 +74,7 @@ h2{
 .card.gabija{--proj:var(--gabija)}
 .card.azoth{--proj:var(--azoth)}
 .card.microfreak{--proj:var(--microfreak)}
+.card.kinnara{--proj:var(--kinnara)}
 .card.fp6{--proj:var(--fp6)}
 .cats{display:flex; flex-wrap:wrap; gap:2.6rem 1rem}
 /* a category with more than one project takes the whole row; single ones share a row */
@@ -206,6 +207,19 @@ footer a:hover{color:var(--accent)}
         <a href="https://tarathestar.github.io/microfreak-dfu/">updater</a>
         <span class="sep">·</span>
         <a href="https://github.com/TaraTheStar/microfreak-dfu">source</a>
+      </p>
+    </li>
+
+    <li class="card kinnara">
+      <h3><a href="https://github.com/TaraTheStar/kinnara">kinnara</a></h3>
+      <p>Packs for the OP-1 Field's open-field platform. The first is iris, a chord
+      instrument: chord buttons under the left hand, one root key under the right, a
+      voicing dial, a bass and eight performance modes, on whatever synth sound the unit
+      is on.</p>
+      <p class="links">
+        <a href="https://github.com/TaraTheStar/kinnara/blob/main/iris/manual.md">manual</a>
+        <span class="sep">·</span>
+        <a href="https://github.com/TaraTheStar/kinnara">source</a>
       </p>
     </li>
 
